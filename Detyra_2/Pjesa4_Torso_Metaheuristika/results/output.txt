@@ -1,0 +1,54 @@
+$ python3 torso.py data/easy.gr --evaluate results/easy_small-graph.json
+Graph easy: n = 1357, m = 2280, decision vectors n! * n ~ 10^3666
+20 decision vectors, official score -1828157 (= -HV, reference (n, n)); normalised HV/n^2 0.992782
+    size    width        t
+    1357       16        0
+    1356       16        1
+    1355       16        2
+    1354       16        3
+    1261       15       96
+    1049       14      308
+     ...
+     331        5     1026
+     315        4     1042
+     298        3     1059
+     284        2     1073
+     273        1     1084
+       1        0     1356
+
+$ python3 torso.py data/medium.gr --evaluate results/medium_medium-graph.json
+Graph medium: n = 1399, m = 13799, decision vectors n! * n ~ 10^3798
+20 decision vectors, official score -1708603 (= -HV, reference (n, n)); normalised HV/n^2 0.872983
+    size    width        t
+    1399      262        0
+    1007      248      392
+     828      236      571
+     790      216      609
+     757      202      642
+     724      186      675
+     ...
+     239       76     1160
+     200       62     1199
+     170       51     1229
+     136       39     1263
+     105       29     1294
+      64       17     1335
+
+$ python3 torso.py data/hard.gr --evaluate results/hard_large-graph.json
+Graph hard: n = 2426, m = 253895, decision vectors n! * n ~ 10^7163
+20 decision vectors, official score -5481649 (= -HV, reference (n, n)); normalised HV/n^2 0.931386
+    size    width        t
+    2426      499        0
+    2376      449       50
+    2326      399      100
+    2260      366      166
+    2194      333      232
+    2128      300      298
+     ...
+     892      108     1534
+     700      102     1726
+     481       86     1945
+     345       54     2081
+     246       36     2180
+     123       17     2303
+
